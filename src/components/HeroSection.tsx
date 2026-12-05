@@ -29,7 +29,7 @@ const HeroSection = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.4 }}
         >
-          AI/ML Engineer | Full Stack Developer | CSE @ GEHU
+          AI Product Builder | Full-Stack Developer | B.Tech CSE '27 @ GEHU
         </motion.p>
 
         <motion.div
@@ -47,7 +47,7 @@ const HeroSection = () => {
           animate={{ opacity: 1 }}
           transition={{ duration: 0.8, delay: 0.7 }}
         >
-          Building intelligent systems & solving real-world problems using AI and scalable technologies.
+          I build AI products end-to-end — from the model call to the deployed UI — and I ship in public.
         </motion.p>
 
         <motion.div

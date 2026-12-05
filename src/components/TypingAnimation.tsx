@@ -1,11 +1,11 @@
 import { useState, useEffect } from "react";
 
 const phrases = [
-  "AI/ML Engineer",
-  "Full Stack Developer",
-  "Building Saarthi – OS assistant",
-  "Innovating with AgroSense AI",
-  "Computer Science Student @ GEHU",
+  "Shipping STUDY-BUDDY — YC W27 applicant",
+  "Building Sunday — the AI coding IDE",
+  "Team Lead, FinVerse AI",
+  "AI Product Builder",
+  "Full-Stack Developer",
 ];
 
 const TypingAnimation = () => {

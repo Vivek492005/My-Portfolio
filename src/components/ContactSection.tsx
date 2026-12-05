@@ -20,11 +20,11 @@ const ContactSection = () => {
 
         <div className="grid md:grid-cols-2 gap-10">
           <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} className="space-y-6">
-            <a href="mailto:vivekbartwal.tech@gmail.com" className="glass-card p-4 flex items-center gap-4 hover:border-primary/40 transition-colors">
+            <a href="mailto:vivekbartwal76@gmail.com" className="glass-card p-4 flex items-center gap-4 hover:border-primary/40 transition-colors">
               <div className="p-3 rounded-lg bg-primary/10"><Mail className="text-primary" size={22} /></div>
               <div>
                 <p className="text-sm text-muted-foreground">Email</p>
-                <p className="text-foreground">vivekbartwal.tech@gmail.com</p>
+                <p className="text-foreground">vivekbartwal76@gmail.com</p>
               </div>
             </a>
             <a href="https://linkedin.com/in/vivek-bartwal-802435353" target="_blank" rel="noopener noreferrer" className="glass-card p-4 flex items-center gap-4 hover:border-primary/40 transition-colors">
@@ -55,7 +55,12 @@ const ContactSection = () => {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             className="glass-card p-6 space-y-5"
-            onSubmit={(e) => e.preventDefault()}
+            onSubmit={(e) => {
+              e.preventDefault();
+              const subject = encodeURIComponent(`Portfolio contact from ${form.name || "a visitor"}`);
+              const body = encodeURIComponent(`${form.message}\n\n— ${form.name} (${form.email})`);
+              window.location.href = `mailto:vivekbartwal76@gmail.com?subject=${subject}&body=${body}`;
+            }}
           >
             <div>
               <label className="text-sm text-muted-foreground mb-1.5 block">Name</label>

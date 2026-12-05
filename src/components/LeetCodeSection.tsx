@@ -2,17 +2,17 @@ import { motion } from "framer-motion";
 import { Trophy, Target, Star, ExternalLink, Award } from "lucide-react";
 
 const stats = {
-  solved: 235,
-  total: 3879,
-  easy: 111,
-  easyTotal: 933,
-  medium: 109,
-  mediumTotal: 2030,
-  hard: 15,
-  hardTotal: 916,
+  solved: 269,
+  total: 4133,
+  easy: 116,
+  easyTotal: 978,
+  medium: 135,
+  mediumTotal: 2158,
+  hard: 18,
+  hardTotal: 997,
   rating: 1492,
-  ranking: 397713,
-  topPercentage: 46.79,
+  ranking: 420529,
+  topPercentage: 47.43,
 };
 
 const badges = [
@@ -39,6 +39,7 @@ const LeetCodeSection = () => {
           <p className="text-muted-foreground max-w-lg">
             Consistency is key. Here's a summary of my problem-solving journey and algorithmic progress.
           </p>
+          <p className="text-xs text-muted-foreground font-mono mt-2">Stats verified live · Dec 2026</p>
         </motion.div>
 
         <div className="grid lg:grid-cols-3 gap-8">

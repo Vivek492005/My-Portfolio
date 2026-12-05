@@ -24,7 +24,7 @@ const ResumeSection = () => (
           <FileText className="text-primary" size={36} />
         </div>
         <h3 className="font-heading font-semibold text-xl mb-2">Vivek Bartwal</h3>
-        <p className="text-muted-foreground text-sm mb-8">B.Tech Student | AI/ML Enthusiast | Full Stack Developer</p>
+        <p className="text-muted-foreground text-sm mb-8">B.Tech CSE '27 · AI Product Builder · Full-Stack Developer</p>
         <div className="flex gap-4">
           <a
             href="https://drive.google.com/file/d/1stv8NeSwDMi85o6zfqRvqdL2HUl3msOB/view?usp=sharing"

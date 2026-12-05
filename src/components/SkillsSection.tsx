@@ -7,6 +7,7 @@ const categories = [
     icon: Code2,
     skills: [
       { name: "Python", level: 90 },
+      { name: "TypeScript", level: 82 },
       { name: "C/C++", level: 85 },
       { name: "Java", level: 80 },
       { name: "JavaScript", level: 82 },
@@ -27,6 +28,7 @@ const categories = [
     icon: Database,
     skills: [
       { name: "React", level: 85 },
+      { name: "Next.js", level: 85 },
       { name: "Node.js", level: 80 },
       { name: "MongoDB", level: 75 },
       { name: "MySQL", level: 88 },
@@ -95,6 +97,22 @@ const SkillsSection = () => (
           </motion.div>
         ))}
       </div>
+
+      <motion.div
+        className="glass-card p-6 mt-8"
+        initial={{ opacity: 0, y: 20 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+      >
+        <p className="text-sm text-muted-foreground mb-3">
+          <span className="text-foreground font-medium">Also in my stack:</span> the tools behind my shipped products
+        </p>
+        <div className="flex flex-wrap gap-2">
+          {["Electron", "Flask", "Tailwind CSS", "Prisma", "Neon", "GitHub Actions", "Render", "Vercel"].map((t) => (
+            <span key={t} className="text-xs font-mono px-3 py-1.5 rounded-full bg-primary/10 text-primary border border-primary/20">{t}</span>
+          ))}
+        </div>
+      </motion.div>
     </div>
   </section>
 );

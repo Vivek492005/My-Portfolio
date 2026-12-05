@@ -21,13 +21,13 @@ const AboutSection = () => (
       <div className="grid md:grid-cols-2 gap-12 items-start">
         <motion.div initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            I'm a Computer Science Engineering student specialized in <span className="text-foreground font-medium">Artificial Intelligence and Machine Learning</span> at <span className="text-primary">Graphic Era Hill University</span> (Batch of 2027). With a current CGPA of <span className="text-foreground font-semibold">8.12</span>, I am dedicated to bridging the gap between complex AI research and practical, impactful applications.
+            I'm a Computer Science Engineering student at <span className="text-primary">Graphic Era Hill University</span> (Batch of 2027, CGPA <span className="text-foreground font-semibold">8.12</span>) — but most of what I know, I learned by shipping. I build AI products end-to-end, from the model call to the deployed UI, and I ship in public.
           </p>
           <p className="text-muted-foreground leading-relaxed mb-4">
-            My work focuses on building intelligent systems that solve real-world challenges. From developing <span className="text-primary">CompileFlow</span>, an interactive compiler pipeline visualizer, to innovating in anomaly detection with <span className="text-primary">TopoForge</span>, I strive to create technology that makes a difference.
+            Right now I'm building <span className="text-primary">STUDY-BUDDY</span>, an AI career & research platform for students — a YC W27 applicant — alongside <span className="text-primary">Sunday</span>, an AI coding-agent IDE, and <span className="text-primary">FinVerse AI</span>, a fintech platform I'm leading as team lead for our B.Tech major project.
           </p>
           <p className="text-muted-foreground leading-relaxed">
-            I am a continuous learner, constantly exploring Generative AI, Cloud Computing, and scalable full-stack architectures. I'm always looking for opportunities to collaborate on innovative projects and contribute to the tech community.
+            I care about products people actually use, not demos that stay on a laptop. I'm always looking for internships, collaborations, and hard problems in AI and software engineering.
           </p>
         </motion.div>
 

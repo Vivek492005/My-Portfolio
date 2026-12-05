@@ -1,26 +1,31 @@
 import { motion } from "framer-motion";
-import { GraduationCap, Code2, Users, Target } from "lucide-react";
+import { Rocket, Terminal, Users, Mic, Trophy } from "lucide-react";
 
 const experienceContent = [
   {
-    title: "Technical Foundation",
-    icon: GraduationCap,
-    content: "During my B.Tech journey at Graphic Era Hill University, I have experienced a transformative phase of both technical and personal growth. The academic environment provided me with a strong foundation in core engineering concepts, while also encouraging me to explore emerging fields like Artificial Intelligence, Machine Learning, and Full Stack Development.",
-  },
-  {
-    title: "Hands-on Innovation",
-    icon: Code2,
-    content: "I actively worked on projects that enhanced my problem-solving abilities and gave me hands-on exposure to real-world applications. From building intelligent systems to developing interactive web solutions, I focused on applying theoretical knowledge into practical implementations.",
-  },
-  {
-    title: "Professional Growth",
+    title: "Nov 2026 — Team Lead, FinVerse AI",
     icon: Users,
-    content: "Beyond academics, my time at the university helped me develop essential soft skills such as teamwork, communication, and leadership. Collaborating with peers on projects, participating in discussions, and engaging in technical learning communities strengthened my ability to work in dynamic environments.",
+    content: "Leading the FinVerse AI team building a fintech platform as our B.Tech major project (Team CSE27-079). Shipped Groww-style portfolio features and a Market Mood Index; live on Render.",
   },
   {
-    title: "Personal Development",
-    icon: Target,
-    content: "On a personal level, this journey taught me discipline, adaptability, and continuous learning. Balancing academics, self-learning, and project development helped me grow into a more confident and goal-oriented individual.",
+    title: "2026 — Founder, STUDY-BUDDY",
+    icon: Rocket,
+    content: "Solo founder of STUDY-BUDDY, an AI career & research platform for students — resume/ATS scoring, interview prep, research matching. Applied to Y Combinator W27 (Nov 2026). Live at studdybuddy.online.",
+  },
+  {
+    title: "2025–26 — Builder, Sunday",
+    icon: Terminal,
+    content: "Building Sunday, an AI coding-agent IDE — VS Code plus an autonomous coding agent. Shipped in public through v2.1.2, with a provider gateway across OpenRouter and Groq.",
+  },
+  {
+    title: "Nov 2026 — Wispr × Scaler, Round 2",
+    icon: Mic,
+    content: "JARVIS Elder Mode — a voice-first Windows companion for elders — reached Round 2 of “India Runs on Voice”. Demo and site shipped; Round 3 shortlist on 13 Dec.",
+  },
+  {
+    title: "2025 — Best Startup Idea, SAARTHI'25",
+    icon: Trophy,
+    content: "Won Best Startup Idea at SAARTHI'25, a national-level hackathon for Persons with Disabilities (PwDs) — my first taste of pitching a product, not just a project.",
   },
 ];
 
@@ -38,10 +43,10 @@ const ExperienceSection = () => {
         >
           <p className="text-primary font-mono text-sm mb-2 tracking-widest uppercase">My Experience</p>
           <h2 className="text-3xl md:text-4xl font-heading font-bold mb-6">
-            My Journey at <span className="gradient-text">Graphic Era Hill University</span>
+            Building in <span className="gradient-text">public</span>
           </h2>
           <p className="text-muted-foreground max-w-2xl mx-auto">
-            A transformative phase shaped by academic excellence, practical innovation, and professional growth.
+            Dated milestones — what I've actually shipped, not just studied. B.Tech CSE '27, Graphic Era Hill University.
           </p>
         </motion.div>
 
@@ -79,7 +84,7 @@ const ExperienceSection = () => {
           className="mt-16 p-8 glass-card border-primary/20 bg-primary/[0.02] text-center max-w-4xl mx-auto"
         >
           <p className="text-lg text-foreground italic leading-relaxed">
-            "Overall, my experience at Graphic Era Hill University has shaped me into a passionate and dedicated tech enthusiast, ready to take on real-world challenges and contribute meaningfully to the field of technology."
+            "Currently: growing STUDY-BUDDY from ₹0, leading FinVerse AI, and shipping Sunday — building in public, shipping &gt; talking."
           </p>
         </motion.div>
       </div>

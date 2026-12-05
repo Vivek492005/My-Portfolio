@@ -1,7 +1,10 @@
 import { motion } from "framer-motion";
-import { Trophy, Award, BookOpen, Code } from "lucide-react";
+import { Trophy, Award, BookOpen, Code, Rocket, Mic, Users } from "lucide-react";
 
 const achievements = [
+  { icon: Rocket, title: "YC W27 Applicant", desc: "Applied to Y Combinator W27 with STUDY-BUDDY — solo founder, Nov 2026" },
+  { icon: Mic, title: "Wispr × Scaler Round 2", desc: "JARVIS Elder Mode reached Round 2 of “India Runs on Voice” (Nov 2026)" },
+  { icon: Users, title: "Team Lead — FinVerse AI", desc: "Leading the FinVerse AI team on our B.Tech major project (Team CSE27-079)" },
   { icon: Trophy, title: "Best Startup Idea", desc: "Secured at SAARTHI’25, a national-level hackathon for Persons with Disabilities (PwDs)" },
   { icon: Code, title: "SIH 2025 Participant", desc: "Participated in Smart India Hackathon with AgroSense AI, developing AR and ML modules" },
   { icon: Award, title: "AWS Certified", desc: "Earned the AWS Skill Builder certification in cloud foundations and architecture" },

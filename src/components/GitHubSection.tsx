@@ -1,10 +1,10 @@
 import { motion } from "framer-motion";
-import { Github, GitCommit, Star, GitFork } from "lucide-react";
+import { Github, GitCommit, Flame, CalendarDays } from "lucide-react";
 
 const stats = [
-  { icon: GitCommit, label: "Total Commits", value: "300+" },
-  { icon: Star, label: "Stars Earned", value: "10+" },
-  { icon: GitFork, label: "Repositories", value: "15+" },
+  { icon: GitCommit, label: "Contributions · last 12 months", value: "1,166" },
+  { icon: Flame, label: "Current streak", value: "9 days" },
+  { icon: CalendarDays, label: "Active days · last year", value: "74" },
 ];
 
 const GitHubSection = () => (
@@ -33,6 +33,10 @@ const GitHubSection = () => (
           </motion.div>
         ))}
       </div>
+
+      <p className="text-xs text-muted-foreground text-center -mt-4 mb-10 font-mono">
+        Longest streak 23 days · best day 69 contributions · verified Dec 2026
+      </p>
 
       <motion.div
         className="glass-card p-6 text-center"

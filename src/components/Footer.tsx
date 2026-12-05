@@ -13,7 +13,7 @@ const Footer = () => (
         <a href="https://linkedin.com/in/vivek-bartwal-802435353" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
           <Linkedin size={20} />
         </a>
-        <a href="mailto:vivekbartwal.tech@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
+        <a href="mailto:vivekbartwal76@gmail.com" className="text-muted-foreground hover:text-primary transition-colors">
           <Mail size={20} />
         </a>
       </div>
