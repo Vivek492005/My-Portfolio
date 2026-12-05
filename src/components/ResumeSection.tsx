@@ -27,7 +27,7 @@ const ResumeSection = () => (
         <p className="text-muted-foreground text-sm mb-8">B.Tech CSE '27 · AI Product Builder · Full-Stack Developer</p>
         <div className="flex gap-4">
           <a
-            href="https://drive.google.com/file/d/1stv8NeSwDMi85o6zfqRvqdL2HUl3msOB/view?usp=sharing"
+            href="https://drive.google.com/file/d/1oVGsa_5e6Mw-6SpaasHu5oZ-Z28DmTpp/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-primary text-primary-foreground font-semibold hover:shadow-[0_0_30px_hsl(var(--primary)/0.4)] transition-all duration-300"
@@ -35,7 +35,7 @@ const ResumeSection = () => (
             <Download size={18} /> Download CV
           </a>
           <a
-            href="https://drive.google.com/file/d/1stv8NeSwDMi85o6zfqRvqdL2HUl3msOB/view?usp=sharing"
+            href="https://drive.google.com/file/d/1oVGsa_5e6Mw-6SpaasHu5oZ-Z28DmTpp/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 px-6 py-3 rounded-lg border border-border text-muted-foreground hover:border-primary/40 hover:text-primary transition-all duration-300"

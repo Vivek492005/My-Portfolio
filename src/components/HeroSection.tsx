@@ -68,7 +68,7 @@ const HeroSection = () => {
           >
             <Mail size={18} /> Contact Me
           </button>
-          <a href="https://drive.google.com/file/d/1stv8NeSwDMi85o6zfqRvqdL2HUl3msOB/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-3 rounded-lg border border-border text-muted-foreground hover:border-primary/40 hover:text-primary transition-all duration-300">
+          <a href="https://drive.google.com/file/d/1oVGsa_5e6Mw-6SpaasHu5oZ-Z28DmTpp/view?usp=sharing" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-3 rounded-lg border border-border text-muted-foreground hover:border-primary/40 hover:text-primary transition-all duration-300">
             <FileText size={18} /> Resume
           </a>
         </motion.div>
