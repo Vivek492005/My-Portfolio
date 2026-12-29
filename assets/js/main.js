@@ -65,6 +65,7 @@
   }
   $$('[data-scramble]').forEach(a => {
     const txt = a.textContent;
+    a.setAttribute('aria-label', txt.trim());   // the scramble only ever changes what is painted
     a.addEventListener('pointerenter', () => scramble(a, txt, 420));
   });
 
@@ -380,6 +381,7 @@
   projects.forEach((pr, i) => {
     const name = $('.project__name', pr);
     name.dataset.name = name.textContent;
+    name.setAttribute('aria-label', name.textContent.trim());
     const card = document.createElement('div');
     card.className = 'ring-card';
     card.dataset.cursor = 'Open';
@@ -527,18 +529,23 @@
     const dec = parseInt(el.dataset.decimals || '0', 10);
     return v.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec }) + (el.dataset.suffix || '');
   };
-  const counters = $$('[data-count]');
-  if (!RM) counters.forEach(el => { el.textContent = countFmt(el, 0); });
+  // The final number is in the HTML and stays there until the element is actually revealed:
+  // nothing is zeroed at load, so a screenshot, a crawler or a blocked script always sees the
+  // real value. Reduced motion never animates.
   function countUp(el) {
     const to = parseFloat(el.dataset.count);
-    if (RM) { el.textContent = countFmt(el, to); return; }
-    const t0 = performance.now(), dur = 1500;
+    const final = countFmt(el, to);
+    if (RM || el._counted) { el.textContent = final; return; }
+    el._counted = true;
+    el.setAttribute('aria-label', final);   // screen readers hear the final value, never a frame
+    const t0 = performance.now(), dur = 1000;
     const step = now => {
       const t = clamp((now - t0) / dur);
-      el.textContent = countFmt(el, t < 1 ? to * (1 - Math.pow(2, -10 * t)) : to);
+      el.textContent = t < 1 ? countFmt(el, to * (1 - Math.pow(2, -10 * t))) : final;
       if (t < 1) requestAnimationFrame(step);
     };
     requestAnimationFrame(step);
+    setTimeout(() => { el.textContent = final; }, dur + 250);   // lands even if rAF is throttled
   }
 
   // stagger siblings
