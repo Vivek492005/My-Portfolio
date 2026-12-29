@@ -1,21 +1,551 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vivek Bartwal — AI Product Builder | STUDY-BUDDY · Sunday · FinVerse AI</title>
-    <meta name="description" content="Portfolio of Vivek Bartwal — B.Tech CSE '27 at Graphic Era Hill University. Building STUDY-BUDDY (YC W27 applicant), Sunday (AI coding IDE) and FinVerse AI (team lead)." />
-    <meta name="author" content="Vivek Bartwal" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Vivek Bartwal — AI builder · Founder of Sunday &amp; STUDY-BUDDY</title>
+<meta name="description" content="Vivek Bartwal is a final-year B.Tech CSE student at Graphic Era Hill University, Dehradun, who builds and ships AI products: Sunday, STUDY-BUDDY and Intentry.">
+<link rel="canonical" href="https://vivek492005.github.io/My-Portfolio/">
+<meta name="theme-color" content="#0b0a09">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://vivek492005.github.io/My-Portfolio/">
+<meta property="og:title" content="Vivek Bartwal — I build AI products people can actually use">
+<meta property="og:description" content="Founder of Sunday (agent-first AI coding IDE) and STUDY-BUDDY, creator of Intentry. Built. Pushed. Verified. Live.">
+<meta property="og:image" content="https://vivek492005.github.io/My-Portfolio/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Instrument+Serif:ital@0;1&amp;family=JetBrains+Mono:wght@400;500;700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="preload" as="image" href="assets/img/vivek-cutout.webp">
+<script>
+  // Progressive enhancement flags. If main.js never runs, the failsafe puts the plain page back.
+  (function () {
+    var d = document.documentElement;
+    d.classList.add('js');
+    try {
+      if (!sessionStorage.getItem('vb-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('intro-on');
+    } catch (e) {}
+    setTimeout(function () { if (!window.__vb) { d.classList.remove('js', 'intro-on'); } }, 6000);
+  })();
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Vivek Bartwal",
+  "url": "https://vivek492005.github.io/My-Portfolio/",
+  "image": "https://vivek492005.github.io/My-Portfolio/assets/img/vivek-photo.webp",
+  "jobTitle": "Founder, Sunday",
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Graphic Era Hill University" },
+  "address": { "@type": "PostalAddress", "addressLocality": "Dehradun", "addressRegion": "Uttarakhand", "addressCountry": "IN" },
+  "sameAs": [
+    "https://github.com/Vivek492005",
+    "https://www.linkedin.com/in/vivek-bartwal-802435353",
+    "https://www.youtube.com/@GamingStreamsShorts",
+    "https://peerlist.io/vivekbartwal158",
+    "https://www.indiehackers.com/Vivek_Bartwal"
+  ]
+}
+</script>
+<script src="assets/js/main.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="grain" aria-hidden="true"></div>
 
-    <meta property="og:title" content="Vivek Bartwal — AI Product Builder" />
-    <meta property="og:description" content="B.Tech CSE '27 · STUDY-BUDDY (YC W27 applicant) · Sunday (AI IDE) · FinVerse AI (team lead)." />
-    <meta property="og:type" content="website" />
+<!-- ================= INTRO (reel 2: toggle → flood → how I work → name) ================= -->
+<div class="intro" id="intro" aria-hidden="true" data-tone="dark">
+  <div class="intro__hud">
+    <span class="hud-c hud-c--tl">VIVEK B. — <span data-clock>00:00:00</span> IST</span>
+    <span class="hud-c hud-c--tr">AI BUILDER — DEHRADUN</span>
+    <span class="hud-c hud-c--bl">BOOT <b class="intro__step">01</b>/04</span>
+  </div>
 
-    <meta name="twitter:card" content="summary" />
-  </head>
+  <div class="intro__scene is-active" data-scene="toggle">
+    <p class="intro__label">Ship mode</p>
+    <div class="toggle">
+      <span class="toggle__state">OFF</span>
+      <span class="toggle__track"><span class="toggle__knob"></span></span>
+      <span class="toggle__state">ON</span>
+    </div>
+    <p class="intro__line" data-line>Just ideas.</p>
+  </div>
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+  <div class="intro__flood"></div>
+
+  <div class="intro__scene" data-scene="build">
+    <p class="intro__build">
+      <span class="intro__serif">Shipping
+        <svg class="scribble" viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M4 20 C 60 6, 120 28, 180 14 S 270 10, 296 18" /></svg>
+      </span>
+      <span class="intro__heavy" data-scramble-to="AI PRODUCTS">AI PRODUCTS</span>
+    </p>
+  </div>
+
+  <div class="intro__scene" data-scene="flow">
+    <p class="intro__how">How I work</p>
+    <div class="intro__pills">
+      <span class="ipill">Describe</span>
+      <svg class="icurve" viewBox="0 0 90 40"><path d="M2 30 C 30 30, 40 8, 70 12" /><path class="icurve__head" d="M64 5 L72 12 L63 18" /></svg>
+      <span class="ipill">Approve</span>
+      <svg class="icurve" viewBox="0 0 90 40"><path d="M2 30 C 30 30, 40 8, 70 12" /><path class="icurve__head" d="M64 5 L72 12 L63 18" /></svg>
+      <span class="ipill ipill--hot">Verify</span>
+    </div>
+  </div>
+
+  <div class="intro__scene" data-scene="name">
+    <p class="intro__name"><span class="intro__chars">VIVEK BARTWAL</span><i class="dot"></i></p>
+    <p class="intro__role">AI builder — Founder, Sunday &amp; STUDY-BUDDY</p>
+    <p class="intro__tags">Agents · LLM products · Full-stack · Shipping</p>
+  </div>
+
+  <div class="fake-cursor" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 2 L20 11 L12 13 L9 21 Z" /></svg>
+    <span>vivek</span>
+  </div>
+
+  <button class="intro__skip" type="button">Skip intro <kbd>↵</kbd></button>
+</div>
+
+<!-- ================= HUD / NAV ================= -->
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Vivek Bartwal — back to top">VB<i class="dot"></i></a>
+  <span class="topbar__clock" aria-hidden="true">DEHRADUN · <span data-clock>00:00:00</span> IST</span>
+  <nav class="nav" aria-label="Primary">
+    <a href="#about" data-scramble>About</a>
+    <a href="#work" data-scramble>Work</a>
+    <a href="#journey" data-scramble>Journey</a>
+    <a href="#contact" data-scramble>Contact</a>
+  </nav>
+  <a class="btn btn--pill topbar__cv" href="https://drive.google.com/file/d/1oVGsa_5e6Mw-6SpaasHu5oZ-Z28DmTpp/view?usp=sharing" target="_blank" rel="noopener" data-magnetic>Resume ↗</a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Mobile">
+    <a href="#about">About</a>
+    <a href="#work">Work</a>
+    <a href="#side-quests">Side quests</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+    <a href="https://drive.google.com/file/d/1oVGsa_5e6Mw-6SpaasHu5oZ-Z28DmTpp/view?usp=sharing" target="_blank" rel="noopener">Resume ↗</a>
+  </nav>
+</div>
+
+<div class="hud-bottom" aria-hidden="true">
+  <span class="hud-bottom__section"><b data-hud-index>01</b> — <span data-hud-label>Stage</span></span>
+  <span class="hud-bottom__bar"><i></i></span>
+  <span class="hud-bottom__coords">30.3165°N 78.0322°E</span>
+</div>
+
+<main id="main">
+
+<!-- ================= 01 HERO STAGE (reel 1) ================= -->
+<section class="hero" id="top" data-theme="dark" data-label="Stage" data-index="01">
+  <div class="hero__sticky">
+    <div class="hero__beams" aria-hidden="true"><i class="beam beam--l"></i><i class="beam beam--c"></i><i class="beam beam--r"></i></div>
+    <div class="hero__floor" aria-hidden="true"></div>
+    <canvas class="hero__dust" aria-hidden="true"></canvas>
+
+    <div class="hero__copy">
+      <p class="eyebrow">AI builder · Dehradun, India</p>
+      <h1 class="hero__title" data-split><span class="sr-only">Vivek Bartwal. </span>I build AI products people can <em>actually</em> use.</h1>
+    </div>
+
+    <div class="hero__aside">
+      <p data-split>Final-year B.Tech CSE at Graphic Era Hill University. Founder of Sunday &amp; STUDY-BUDDY, creator of Intentry, co-founder of Unlisted America.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--hot" href="#work" data-magnetic>See the work ↓</a>
+        <a class="btn btn--ghost" href="#contact" data-magnetic>Say hi</a>
+      </div>
+    </div>
+
+    <div class="stage">
+      <div class="world">
+        <img class="hero__person" src="assets/img/vivek-cutout.webp" alt="Vivek Bartwal" width="592" height="603" fetchpriority="high">
+        <div class="word" aria-hidden="true">
+          <span class="L" data-c="V"><span class="L__face">V</span></span>
+          <span class="L" data-c="I"><span class="L__face">I</span></span>
+          <span class="L" data-c="V"><span class="L__face">V</span></span>
+          <span class="L" data-c="E"><span class="L__face">E</span></span>
+          <span class="L" data-c="K"><span class="L__face">K</span></span>
+          <span class="word__serif">bartwal<svg class="scribble" viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M4 20 C 60 6, 120 28, 180 14 S 270 10, 296 18" /></svg></span>
+        </div>
+        <div class="card3d" style="--x:-34vw; --y:-4vh; --z0:-1900px; --ry:16deg" aria-hidden="true"><b>5</b><span>products shipped</span></div>
+        <div class="card3d" style="--x:33vw; --y:-12vh; --z0:-1650px; --ry:-14deg" aria-hidden="true"><b>8<small>/11d</small></b><span>Sunday releases in 11 days</span></div>
+        <div class="card3d" style="--x:-25vw; --y:14vh; --z0:-1350px; --ry:10deg" aria-hidden="true"><b>1,625</b><span>practice questions in STUDY-BUDDY</span></div>
+        <div class="card3d" style="--x:27vw; --y:11vh; --z0:-1150px; --ry:-10deg" aria-hidden="true"><b>785</b><span>LinkedIn followers</span></div>
+      </div>
+    </div>
+
+    <ul class="hero__stats" aria-label="Quick numbers">
+      <li><b>5</b><span>products shipped</span></li>
+      <li><b>8</b><span>Sunday releases in 11 days</span></li>
+      <li><b>1,625</b><span>practice questions (1,130 quiz + 495 DSA)</span></li>
+      <li><b>785</b><span>LinkedIn followers</span></li>
+    </ul>
+
+    <div class="hero__foot">
+      <span>Founder, Sunday &amp; STUDY-BUDDY · Co-founder, Unlisted America</span>
+      <span class="scroll-cue">Scroll <i></i></span>
+    </div>
+    <div class="hero__fade" aria-hidden="true"></div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__inner">
+    <div class="marquee__track">
+      <span>Built.</span><i class="dot"></i><span class="o">Pushed.</span><i class="dot"></i><span>Verified.</span><i class="dot"></i><span class="o">Live.</span><i class="dot"></i>
+      <span>Built.</span><i class="dot"></i><span class="o">Pushed.</span><i class="dot"></i><span>Verified.</span><i class="dot"></i><span class="o">Live.</span><i class="dot"></i>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 02 ABOUT ================= -->
+<section class="about" id="about" data-theme="dark" data-label="About" data-index="02">
+  <p class="ghost" data-ghost="0.35" aria-hidden="true">Founder · Builder · Founder · Builder ·</p>
+  <div class="about__grid">
+    <p class="label" data-reveal>(02) About</p>
+    <h2 class="about__statement" data-words>I'm a builder first. I don't wait for permission to <em>ship.</em></h2>
+    <div class="about__body">
+      <p data-reveal>I'm Vivek Bartwal, a final-year B.Tech CSE student at Graphic Era Hill University, Dehradun. I founded <strong>Sunday</strong>, an agent-first AI coding IDE built on VS Code, <strong>STUDY-BUDDY</strong>, a free AI career platform for students, and <strong>Intentry</strong>, an open-source intent ledger that checks whether your AI agent actually did what you asked. I also co-founded <strong>Unlisted America</strong>, which helps small US businesses get found online.</p>
+      <p data-reveal>Everything on this page is something I built and shipped — with real numbers only, and no traction I can't show you.</p>
+    </div>
+    <dl class="facts" data-reveal>
+      <div><dt>Based in</dt><dd>Dehradun, Uttarakhand, India</dd></div>
+      <div><dt>Studying</dt><dd>B.Tech CSE, Graphic Era Hill University (2023–2027)</dd></div>
+      <div><dt>Building</dt><dd>Sunday · STUDY-BUDDY · Intentry</dd></div>
+      <div><dt>Open to</dt><dd>Internships, collaborations, hard problems in AI</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- ================= 03 PROCESS (reel 2: how I work) ================= -->
+<section class="process" id="process" data-theme="light" data-label="How I work" data-index="03">
+  <div class="process__sticky">
+    <div class="process__head">
+      <p class="label" data-reveal>(03) How I work</p>
+      <h2 class="process__title" data-reveal>Built <span class="neq">≠</span> <span class="u">live.<svg class="scribble" viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M4 20 C 60 6, 120 28, 180 14 S 270 10, 296 18" /></svg></span></h2>
+      <p class="process__sub" data-reveal>Four different things. Nothing is done until it's verified live.</p>
+    </div>
+    <ol class="flow">
+      <li class="flow__step"><span class="flow__num">Step 01</span><span class="pill">Built</span><span class="flow__cap">It runs on my machine. Step one, not the finish line.</span></li>
+      <li class="flow__step"><span class="flow__num">Step 02</span><span class="pill">Pushed</span><span class="flow__cap">On GitHub, versioned and reviewable by anyone.</span></li>
+      <li class="flow__step"><span class="flow__num">Step 03</span><span class="pill">Verified</span><span class="flow__cap">Checked against what I actually asked for — tests, probes, real data.</span></li>
+      <li class="flow__step"><span class="flow__num">Step 04</span><span class="pill pill--hot">Live</span><span class="flow__cap">A real URL anyone can open. Only now is it done.</span></li>
+      <svg class="flow__curves" aria-hidden="true"><defs><marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M1 1 L8 5 L1 9" fill="none" stroke="#c42a06" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></marker></defs><path /><path /><path /></svg>
+    </ol>
+    <div class="fake-cursor fake-cursor--flow" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="22" height="22"><path d="M3 2 L20 11 L12 13 L9 21 Z" /></svg>
+      <span>vivek</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 04 WORK (reel 3: big type + 3D ring) ================= -->
+<section class="work" id="work" data-theme="light" data-label="Selected work" data-index="04">
+  <div class="work__intro">
+    <p class="label" data-reveal>(04) Selected work</p>
+    <h2 class="work__title" data-reveal><span data-text="Featured">Featured</span><span data-text="projects">projects</span></h2>
+    <p class="work__note" data-reveal>Five things I've built and shipped.<span class="only-fx"> Scroll to turn the ring — or use ← → keys.</span></p>
+  </div>
+
+  <div class="work__pin">
+    <div class="work__sticky">
+      <div class="work__ring-wrap" aria-hidden="true"><div class="work__ring"></div><div class="work__shadow"></div></div>
+
+      <div class="work__list">
+
+        <article class="project" id="p-sunday" style="--mbg:#16235f">
+          <figure class="project__media">
+            <div class="mock-ide">
+              <div class="mock-ide__bar"><i></i><i></i><i></i><span>Sunday — my-app</span></div>
+              <div class="mock-ide__body">
+                <div class="mock-ide__code"><i style="--w:62%"></i><i style="--w:44%;--c:#ffa431"></i><i style="--w:78%"></i><i style="--w:36%;--c:#7aa2ff"></i><i style="--w:58%"></i><i style="--w:70%;--c:#ffa431"></i><i style="--w:40%"></i><i style="--w:64%"></i></div>
+                <div class="mock-ide__agent">
+                  <p class="mock-ide__who"><img src="assets/img/sunday-logo.webp" alt="" width="28" height="28" loading="lazy"> Sunday agent</p>
+                  <ol>
+                    <li class="done"><b>Describe</b><span>"Add a dark-mode toggle"</span></li>
+                    <li class="done"><b>Plan</b><span>3 files · no edits yet</span></li>
+                    <li class="now"><b>Approve</b><span>theme.ts ✓ app.tsx ✓ styles.css …</span></li>
+                    <li><b>Verify</b><span>build + checks</span></li>
+                  </ol>
+                  <p class="mock-ide__btns"><span>Approve</span><span>Skip</span></p>
+                </div>
+              </div>
+            </div>
+            <figcaption class="sr-only">Illustration of the Sunday IDE agent panel: describe, plan, approve, verify.</figcaption>
+          </figure>
+          <div class="project__info">
+            <p class="project__meta"><span class="project__idx">01</span><span class="tag">v3.1.0 · released 27 Dec 2026</span></p>
+            <h3 class="project__name" data-scramble-on-active>Sunday</h3>
+            <p class="project__kicker">Agent-first AI coding IDE · <span class="claim">Describe. Approve. Verify.</span></p>
+            <p class="project__desc">VS Code plus an autonomous AI agent you can trust: it plans before it edits, asks for approval file by file, and verifies its own work. Every model via OpenRouter and Groq, bring-your-own-key, with an Ollama fallback.</p>
+            <ul class="project__stats">
+              <li><b>8</b><span>releases in 11 days</span></li>
+              <li><b>3.1.0</b><span>latest version, 9 release assets</span></li>
+              <li><b>200</b><span>free requests / day on the hosted gateway</span></li>
+            </ul>
+            <ul class="chips"><li>TypeScript</li><li>VS Code fork</li><li>OpenRouter</li><li>Groq</li><li>Render</li><li>GitHub Actions</li></ul>
+            <p class="project__links"><a class="link" href="https://github.com/Vivek492005/Sunday" target="_blank" rel="noopener">GitHub ↗</a><a class="link" href="https://github.com/Vivek492005/Sunday/releases" target="_blank" rel="noopener">Releases ↗</a><span class="role">Founder &amp; CEO</span></p>
+          </div>
+        </article>
+
+        <article class="project" id="p-studybuddy" style="--mbg:#1b1430">
+          <figure class="project__media">
+            <div class="browser"><div class="browser__bar"><i></i><i></i><i></i><span>studdybuddy.online</span></div><img src="assets/img/studybuddy.webp" alt="STUDY-BUDDY landing page: Your AI career co-pilot, from campus to offer letter" width="1120" height="700" loading="lazy"></div>
+          </figure>
+          <div class="project__info">
+            <p class="project__meta"><span class="project__idx">02</span><span class="tag">Web app · solo-built</span></p>
+            <h3 class="project__name" data-scramble-on-active>STUDY-BUDDY</h3>
+            <p class="project__kicker">Free AI career platform for students</p>
+            <p class="project__desc">Resume analyser with a shareable score, DSA and quiz practice, and skill roadmaps. No sign-up needed to try.</p>
+            <ul class="project__stats">
+              <li><b>1,130</b><span>quiz questions</span></li>
+              <li><b>495</b><span>DSA questions</span></li>
+              <li><b>91</b><span>Lab tools</span></li>
+            </ul>
+            <p class="project__extra">30 skills · 20 roles · 439 roadmap resources · applied to Y Combinator W27</p>
+            <ul class="chips"><li>Flask</li><li>Python</li><li>Gemini</li><li>TF-IDF / BM25</li><li>Render</li><li>Brevo</li></ul>
+            <p class="project__links"><a class="link" href="https://studdybuddy.online/" target="_blank" rel="noopener">Visit site ↗</a><a class="link" href="https://github.com/Vivek492005/STUDY-BUDDY" target="_blank" rel="noopener">GitHub ↗</a><span class="role">Founder (solo)</span></p>
+          </div>
+        </article>
+
+        <article class="project" id="p-intentry" style="--mbg:#efe5d0">
+          <figure class="project__media">
+            <div class="browser browser--light"><div class="browser__bar"><i></i><i></i><i></i><span>github.com/Vivek492005/Intentry</span></div><img src="assets/img/intentry.webp" alt="Intentry: write the rule once, check every diff against it" width="1120" height="700" loading="lazy"></div>
+          </figure>
+          <div class="project__info">
+            <p class="project__meta"><span class="project__idx">03</span><span class="tag">v0.9.1 · open source · Claude Code plugin</span></p>
+            <h3 class="project__name" data-scramble-on-active>Intentry</h3>
+            <p class="project__kicker">Intent ledger for AI coding agents</p>
+            <p class="project__desc">What you asked your AI to do — and a check that it did. A local ledger of your decisions and constraints, briefed into every prompt and verified against every diff.</p>
+            <ul class="project__stats">
+              <li><b>346/347</b><span>tests passing</span></li>
+              <li><b>71</b><span>rules recorded across 11 of my projects</span></li>
+              <li><b>2/2</b><span>violations caught by the probe, 0 false alarms</span></li>
+            </ul>
+            <div class="install"><code>claude plugin marketplace add Vivek492005/Intentry</code><button class="copy" type="button" data-copy="claude plugin marketplace add Vivek492005/Intentry">Copy</button></div>
+            <ul class="chips"><li>TypeScript</li><li>CLI</li><li>MCP server</li><li>Hooks</li></ul>
+            <p class="project__links"><a class="link" href="https://github.com/Vivek492005/Intentry" target="_blank" rel="noopener">GitHub ↗</a><span class="role">Creator</span></p>
+          </div>
+        </article>
+
+        <article class="project" id="p-finverse" style="--mbg:#1c2a22">
+          <figure class="project__media project__media--photo">
+            <img src="assets/img/finverse.webp" alt="FinVerse workspace on a phone showing monthly cash flow" width="960" height="900" loading="lazy">
+          </figure>
+          <div class="project__info">
+            <p class="project__meta"><span class="project__idx">04</span><span class="tag">B.Tech major project · Team CSE27-079</span></p>
+            <h3 class="project__name" data-scramble-on-active>FinVerse AI</h3>
+            <p class="project__kicker">AI financial-intelligence platform</p>
+            <p class="project__desc">Numbers stay deterministic and auditable — the LLM only interprets, it never invents figures. Guest demo, Google sign-in, and an "Editorial Bands" design system.</p>
+            <ul class="project__stats project__stats--text">
+              <li><b>Team lead</b><span>with Sarthak Thapliyal, Ayushman Kothari &amp; Vidish Bijalwan</span></li>
+              <li><b>Guide</b><span>Dr. Prateek Srivastava, GEHU</span></li>
+            </ul>
+            <ul class="chips"><li>Next.js</li><li>NestJS</li><li>Prisma</li><li>PostgreSQL</li><li>OpenRouter</li><li>Render</li></ul>
+            <p class="project__links"><a class="link" href="https://finverse-eelh.onrender.com/" target="_blank" rel="noopener">Visit demo ↗</a><a class="link" href="https://github.com/FinverseAI/FinVerse-AI" target="_blank" rel="noopener">GitHub ↗</a></p>
+          </div>
+        </article>
+
+        <article class="project" id="p-unlisted" style="--mbg:#f4e6df">
+          <figure class="project__media">
+            <div class="browser browser--light"><div class="browser__bar"><i></i><i></i><i></i><span>unlisted-america.onrender.com</span></div><img src="assets/img/unlisted.webp" alt="Unlisted America landing page: the best businesses in America aren't on Google. Yet." width="1120" height="700" loading="lazy"></div>
+          </figure>
+          <div class="project__info">
+            <p class="project__meta"><span class="project__idx">05</span><span class="tag">Co-founded Nov 2026 · live</span></p>
+            <h3 class="project__name" data-scramble-on-active>Unlisted America</h3>
+            <p class="project__kicker">America's invisible businesses, listed</p>
+            <p class="project__desc">Fast, affordable websites for small US businesses that have no online presence — a landing page plus a showcase of reference designs, and outreach run by email and Instagram.</p>
+            <ul class="project__stats">
+              <li><b>160+</b><span>US businesses contacted</span></li>
+              <li><b>20</b><span>business categories</span></li>
+              <li><b>89</b><span>reference designs</span></li>
+            </ul>
+            <ul class="chips"><li>Web design</li><li>Landing + showcase</li><li>Outreach</li><li>Render</li></ul>
+            <p class="project__links"><a class="link" href="https://unlisted-america.onrender.com/" target="_blank" rel="noopener">Visit site ↗</a><a class="link" href="https://www.instagram.com/unlistedamerica/" target="_blank" rel="noopener">Instagram ↗</a><span class="role">Co-founder, with Vidish Bijalwan</span></p>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="work__nav">
+        <button class="work__arrow" type="button" data-dir="-1" aria-label="Previous project">←</button>
+        <span class="work__count"><b data-work-current>01</b> / 05</span>
+        <span class="work__dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <button class="work__arrow" type="button" data-dir="1" aria-label="Next project">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 05 SIDE QUESTS (reel 1: caution tape) ================= -->
+<section class="quests" id="side-quests" data-theme="dark" data-label="Side quests" data-index="05">
+  <div class="tape tape--a" aria-hidden="true"><div class="tape__track"><span>Side quests ✦ Built for fun ✦ Still shipped ✦ Side quests ✦ Built for fun ✦ Still shipped ✦ Side quests ✦ Built for fun ✦ Still shipped ✦</span><span>Side quests ✦ Built for fun ✦ Still shipped ✦ Side quests ✦ Built for fun ✦ Still shipped ✦ Side quests ✦ Built for fun ✦ Still shipped ✦</span></div></div>
+  <div class="tape tape--b" aria-hidden="true"><div class="tape__track"><span>Do not cross ✦ Experiments inside ✦ Do not cross ✦ Experiments inside ✦ Do not cross ✦ Experiments inside ✦</span><span>Do not cross ✦ Experiments inside ✦ Do not cross ✦ Experiments inside ✦ Do not cross ✦ Experiments inside ✦</span></div></div>
+
+  <header class="quests__head">
+    <p class="label" data-reveal>(05) Side quests</p>
+    <h2 class="quests__title" data-reveal>My <em>side</em> quests.</h2>
+    <p class="quests__sub" data-reveal>Smaller builds and experiments — the stuff that taught me the most.</p>
+  </header>
+
+  <div class="quests__grid">
+    <article class="quest" style="--r:-2.2deg" data-reveal>
+      <p class="quest__tag">Quest 01 · v0.10.0</p>
+      <h3>JARVIS-AI</h3>
+      <p>A Windows voice + text AI companion with tool-calling — my own JARVIS. Phases 0–9 complete; v1.0.0 is reserved for the hardware-verified release.</p>
+      <p class="quest__stat">JARVIS Elder Mode reached Round 2 of Wispr × Scaler "India Runs on Voice"</p>
+      <ul class="chips"><li>Python</li><li>Voice pipeline</li><li>LLM tool-calling</li></ul>
+      <p class="project__links"><a class="link" href="https://github.com/Vivek492005/JARVIS-AI---YOUR-PERSONAL-AI-COMPANION" target="_blank" rel="noopener">Code ↗</a><a class="link" href="https://youtu.be/7unsRYR8wPc" target="_blank" rel="noopener">Demo video ↗</a></p>
+    </article>
+
+    <article class="quest quest--shot" style="--r:1.6deg" data-reveal>
+      <p class="quest__tag">Quest 02 · live</p>
+      <h3>Rankly</h3>
+      <img src="assets/img/rankly.webp" alt="Rankly student leaderboard: claim the number one spot" width="1120" height="700" loading="lazy">
+      <p>A leaderboard where students pay to climb the rank. Bids stream in real time and rankings reset weekly.</p>
+      <p class="project__links"><a class="link" href="https://ranklyy.vercel.app/" target="_blank" rel="noopener">Visit site ↗</a></p>
+    </article>
+
+    <article class="quest" style="--r:-1deg" data-reveal>
+      <p class="quest__tag">Quest 03 · YouTube</p>
+      <h3>Gaming Streams Shorts</h3>
+      <p>Daily Minecraft Shorts, edited with a data-driven loop — every Short built to break out.</p>
+      <ul class="quest__nums">
+        <li><b data-count="28.5" data-decimals="1" data-suffix="K">28.5K</b><span>views in 28 days</span></li>
+        <li><b data-count="117.5" data-decimals="1">117.5</b><span>watch hours</span></li>
+        <li><b data-count="1996">1,996</b><span>views on the best Short</span></li>
+      </ul>
+      <p class="project__links"><a class="link" href="https://www.youtube.com/@GamingStreamsShorts" target="_blank" rel="noopener">Channel ↗</a></p>
+    </article>
+
+    <article class="quest" style="--r:2deg" data-reveal>
+      <p class="quest__tag">Quest 04</p>
+      <h3>CompileFlow</h3>
+      <p>An interactive multi-language compiler pipeline visualiser: lexical analysis, parsing and Intel x86 code generation, step by step.</p>
+      <ul class="chips"><li>React</li><li>TypeScript</li><li>Compiler design</li></ul>
+      <p class="project__links"><a class="link" href="https://vivek492005.github.io/CompileFlow-An-Interactive-Multi-Language-Compiler-Pipeline-Visualizer-with-Intel-Code-Generation/" target="_blank" rel="noopener">Demo ↗</a><a class="link" href="https://github.com/Vivek492005/CompileFlow-An-Interactive-Multi-Language-Compiler-Pipeline-Visualizer-with-Intel-Code-Generation" target="_blank" rel="noopener">Code ↗</a></p>
+    </article>
+
+    <article class="quest" style="--r:-1.8deg" data-reveal>
+      <p class="quest__tag">Quest 05</p>
+      <h3>TopoForge</h3>
+      <p>Real-time anomaly detection for network traffic using Topological Data Analysis.</p>
+      <ul class="chips"><li>Python</li><li>TDA</li><li>Machine learning</li></ul>
+      <p class="project__links"><a class="link" href="https://vivek492005.github.io/TopoForge---Real-time-Anomaly-Detection-Platform-using-Topological-Data-Analysis-TDA-/" target="_blank" rel="noopener">Demo ↗</a><a class="link" href="https://github.com/Vivek492005/TopoForge---Real-time-Anomaly-Detection-Platform-using-Topological-Data-Analysis-TDA-" target="_blank" rel="noopener">Code ↗</a></p>
+    </article>
+
+    <aside class="archive" data-reveal>
+      <p class="quest__tag">From the archive · college projects</p>
+      <ul>
+        <li><span>Live Face Recognition Attendance</span><em>Python · OpenCV</em></li>
+        <li><span>Stock Portfolio Optimizer</span><em>C++ · Greedy + 0/1 Knapsack</em></li>
+        <li><span>Smart Resume Parser &amp; Job Recommender</span><em>Java</em></li>
+        <li><span>Voice Assistant with ML intent classification</span><em>Python · ML</em></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= 06 JOURNEY (reel 3: where I've been) ================= -->
+<section class="journey" id="journey" data-theme="dark" data-label="Journey" data-index="06">
+  <p class="ghost ghost--low" data-ghost="-0.3" aria-hidden="true">2023 — 2026 · Building in public ·</p>
+  <p class="label" data-reveal>(06) Journey</p>
+  <h2 class="journey__title" data-reveal>Where I've <br>been</h2>
+
+  <ol class="timeline">
+    <li class="tl-row" data-reveal><span class="tl-row__when">2026 — now</span><span class="tl-row__role">Founder &amp; CEO</span><span class="tl-row__org">Sunday</span><span class="tl-row__note">Agent-first AI coding IDE · 8 releases in 11 days</span></li>
+    <li class="tl-row" data-reveal><span class="tl-row__when">Dec 2026 — now</span><span class="tl-row__role">Creator</span><span class="tl-row__org">Intentry</span><span class="tl-row__note">Open-source Claude Code plugin</span></li>
+    <li class="tl-row" data-reveal><span class="tl-row__when">Nov 2026 — now</span><span class="tl-row__role">Co-founder</span><span class="tl-row__org">Unlisted America</span><span class="tl-row__note">Websites for small US businesses, with Vidish Bijalwan</span></li>
+    <li class="tl-row" data-reveal><span class="tl-row__when">Nov 2026</span><span class="tl-row__role">Team lead</span><span class="tl-row__org">FinVerse AI</span><span class="tl-row__note">B.Tech major project, Team CSE27-079</span></li>
+    <li class="tl-row" data-reveal><span class="tl-row__when">Aug 2026</span><span class="tl-row__role">Web Development Intern</span><span class="tl-row__org">InAmigos Foundation</span><span class="tl-row__note">1–15 Aug 2026</span></li>
+    <li class="tl-row" data-reveal><span class="tl-row__when">2025 — now</span><span class="tl-row__role">Founder</span><span class="tl-row__org">STUDY-BUDDY</span><span class="tl-row__note">Free AI career platform, solo-built</span></li>
+    <li class="tl-row" data-reveal><span class="tl-row__when">2023 — 2027</span><span class="tl-row__role">B.Tech, Computer Science &amp; Engineering</span><span class="tl-row__org">Graphic Era Hill University</span><span class="tl-row__note">Dehradun, Uttarakhand</span></li>
+  </ol>
+
+  <div class="proof">
+    <h3 class="proof__title" data-reveal>Proof, not adjectives.</h3>
+    <ul class="proof__grid">
+      <li data-reveal><b data-count="1166">1,166</b><span>GitHub contributions in the last 12 months</span><a class="link" href="https://github.com/Vivek492005" target="_blank" rel="noopener">GitHub ↗</a></li>
+      <li data-reveal><b data-count="269">269</b><span>LeetCode problems solved · contest rating 1492</span><a class="link" href="https://leetcode.com/u/Vivek_Bartwal/" target="_blank" rel="noopener">LeetCode ↗</a></li>
+      <li data-reveal><b>YC W27</b><span>Applied to Y Combinator with STUDY-BUDDY as a solo founder (Nov 2026)</span></li>
+      <li data-reveal><b>Round 2</b><span>Wispr × Scaler "India Runs on Voice" with JARVIS Elder Mode (Nov 2026)</span></li>
+      <li data-reveal><b>Best Startup Idea</b><span>SAARTHI'25, a national-level hackathon for persons with disabilities</span></li>
+      <li data-reveal><b>SIH 2025</b><span>Smart India Hackathon participant with AgroSense AI (AR + ML modules)</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================= 07 SKILLS ================= -->
+<section class="skills" id="skills" data-theme="dark" data-label="Toolbox" data-index="07">
+  <header class="skills__head">
+    <p class="label" data-reveal>(07) Toolbox</p>
+    <h2 class="skills__title" data-reveal>The toolbox.</h2>
+    <p class="skills__sub" data-reveal>No percentage bars. Where it matters, each tool points to the project I used it in.</p>
+  </header>
+  <dl class="skills__rows">
+    <div class="skill-row" data-reveal><dt>Languages</dt><dd><span class="skill">Python<sup>STUDY-BUDDY · JARVIS</sup></span><span class="skill">TypeScript<sup>Sunday · Intentry</sup></span><span class="skill">JavaScript</span><span class="skill">Java<sup>Resume Parser</sup></span><span class="skill">C++<sup>Portfolio Optimizer</sup></span></dd></div>
+    <div class="skill-row" data-reveal><dt>Frontend</dt><dd><span class="skill">React<sup>CompileFlow</sup></span><span class="skill">Next.js<sup>FinVerse</sup></span><span class="skill">HTML / CSS</span><span class="skill">Tailwind</span></dd></div>
+    <div class="skill-row" data-reveal><dt>Backend</dt><dd><span class="skill">Flask<sup>STUDY-BUDDY</sup></span><span class="skill">NestJS<sup>FinVerse</sup></span><span class="skill">Node.js</span><span class="skill">REST APIs</span><span class="skill">Prisma<sup>FinVerse</sup></span><span class="skill">PostgreSQL<sup>FinVerse</sup></span></dd></div>
+    <div class="skill-row" data-reveal><dt>AI / ML</dt><dd><span class="skill">Gemini API<sup>STUDY-BUDDY</sup></span><span class="skill">OpenRouter<sup>Sunday · FinVerse</sup></span><span class="skill">Groq<sup>Sunday</sup></span><span class="skill">LLM agents &amp; tool-calling<sup>Sunday · JARVIS</sup></span><span class="skill">TF-IDF / BM25 retrieval<sup>STUDY-BUDDY</sup></span><span class="skill">OpenCV<sup>Face attendance</sup></span><span class="skill">Intent classification<sup>Voice assistant</sup></span></dd></div>
+    <div class="skill-row" data-reveal><dt>DevOps &amp; tools</dt><dd><span class="skill">Git &amp; GitHub</span><span class="skill">GitHub Actions CI/CD<sup>Sunday</sup></span><span class="skill">Render</span><span class="skill">Vercel<sup>Rankly</sup></span><span class="skill">Docker basics</span></dd></div>
+    <div class="skill-row" data-reveal><dt>Product</dt><dd><span class="skill">Product strategy</span><span class="skill">Pricing</span><span class="skill">₹0-budget growth</span><span class="skill">Content systems<sup>Gaming Shorts</sup></span><span class="skill">Honest-metrics reporting</span></dd></div>
+  </dl>
+</section>
+
+<!-- ================= 08 FINALE (reel 1: giant type behind the cutout) ================= -->
+<section class="finale" id="contact" data-theme="cream" data-label="Contact" data-index="08">
+  <p class="label finale__label">(08) Contact</p>
+  <p class="finale__lead">Open to internships, collaborations and hard problems in AI.</p>
+  <h2 class="finale__type"><span class="ln"><span>Let's</span></span><span class="ln"><span>build.</span></span></h2>
+  <img class="finale__person" src="assets/img/vivek-cutout.webp" alt="" width="592" height="603" loading="lazy">
+  <div class="finale__bar">
+    <a class="pill-btn" href="mailto:vivekbartwal76@gmail.com" data-magnetic>vivekbartwal76@gmail.com</a>
+    <button class="pill-btn pill-btn--icon copy" type="button" data-copy="vivekbartwal76@gmail.com" aria-label="Copy email address">Copy</button>
+    <a class="pill-btn" href="https://wa.me/917088343390" target="_blank" rel="noopener" data-magnetic>WhatsApp ↗</a>
+    <a class="pill-btn" href="https://www.linkedin.com/in/vivek-bartwal-802435353" target="_blank" rel="noopener" data-magnetic>LinkedIn ↗</a>
+    <a class="pill-btn" href="https://github.com/Vivek492005" target="_blank" rel="noopener" data-magnetic>GitHub ↗</a>
+    <a class="pill-btn pill-btn--hot" href="https://drive.google.com/file/d/1oVGsa_5e6Mw-6SpaasHu5oZ-Z28DmTpp/view?usp=sharing" target="_blank" rel="noopener" data-magnetic>Resume ↗</a>
+    <a class="pill-btn pill-btn--ghost" href="#top" data-magnetic>Back to the top ↑</a>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer__claim">Built. Pushed. Verified. <em>Live.</em></p>
+  <div class="footer__cols">
+    <div>
+      <p class="footer__h">Elsewhere</p>
+      <a href="https://www.youtube.com/@GamingStreamsShorts" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.instagram.com/studdy_buddy_v1/" target="_blank" rel="noopener">Instagram · STUDY-BUDDY</a>
+      <a href="https://www.instagram.com/unlistedamerica/" target="_blank" rel="noopener">Instagram · Unlisted America</a>
+      <a href="https://peerlist.io/vivekbartwal158" target="_blank" rel="noopener">Peerlist</a>
+      <a href="https://www.indiehackers.com/Vivek_Bartwal" target="_blank" rel="noopener">Indie Hackers</a>
+    </div>
+    <div>
+      <p class="footer__h">Contact</p>
+      <a href="mailto:vivekbartwal76@gmail.com">vivekbartwal76@gmail.com</a>
+      <a href="https://wa.me/917088343390" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://github.com/Vivek492005" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div>
+      <p class="footer__h">This site</p>
+      <span>Numbers checked 29 Dec 2026</span>
+      <button class="footer__replay" type="button">Replay intro ↺</button>
+    </div>
+  </div>
+  <p class="footer__legal">© 2026 Vivek Bartwal · Designed &amp; built in Dehradun</p>
+</footer>
+
+<div class="cursor" aria-hidden="true"><i class="cursor__ring"><span class="cursor__label"></span></i><i class="cursor__dot"></i></div>
+<div class="toast" role="status" aria-live="polite"></div>
+</body>
 </html>
