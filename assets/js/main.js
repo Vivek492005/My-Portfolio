@@ -137,9 +137,12 @@
     chars.textContent = '';
     [...t].forEach((ch, i) => {
       const s = document.createElement('span');
-      s.className = 'ch'; s.textContent = ch === ' ' ? '\u00a0' : ch; s.style.setProperty('--ci', i);
+      s.className = ch === ' ' ? 'ch ch--sp' : 'ch'; s.textContent = ch === ' ' ? '\u00a0' : ch; s.style.setProperty('--ci', i);
       chars.appendChild(s);
     });
+    // keep the dot on the same line as the last letter when the name wraps (phones)
+    const dot = chars.parentElement.querySelector('.dot');
+    if (dot) chars.appendChild(dot);
   }
 
   async function runIntro() {
