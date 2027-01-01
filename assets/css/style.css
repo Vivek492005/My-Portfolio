@@ -920,3 +920,12 @@ html:not(.fx) .hero__floor { height: 34%; top: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; transition-delay: 0s !important; }
   .grain { display: none; }
 }
+
+/* ---------- anime.js layer (assets/js/anime-fx.js) ---------- */
+.afx-busy { transition: none !important; }
+.tl-line { position: absolute; top: 0; left: calc(var(--pad) * -.5 - 10px); width: 20px; overflow: visible; pointer-events: none; }
+.tl-line__track { fill: none; stroke: var(--line); stroke-width: 1; }
+.tl-line__ink { fill: none; stroke: var(--hot); stroke-width: 2; stroke-linecap: round; }
+.tl-line__dot { fill: var(--hot); stroke: var(--bg); stroke-width: 3; }
+.tl-row.is-lit:not(:hover) .tl-row__when { color: var(--hot); }
+.fch { display: inline-block; transform-origin: 50% 100%; }

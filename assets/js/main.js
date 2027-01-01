@@ -469,7 +469,8 @@
       finale.style.setProperty('--cx', `${((1 - e) * 4).toFixed(2)}vw`);
       finale.style.setProperty('--cr', `${((1 - e) * 60).toFixed(1)}px`);
       if (RM) return;
-      lines.forEach((l, i) => l.style.setProperty('--rise', `${((1 - smooth(0.2 + i * 0.12, 0.7 + i * 0.12, p)) * 105).toFixed(1)}%`));
+      // with the anime.js layer (html.afx) the letters drop in instead of the lines rising
+      if (!root.classList.contains('afx')) lines.forEach((l, i) => l.style.setProperty('--rise', `${((1 - smooth(0.2 + i * 0.12, 0.7 + i * 0.12, p)) * 105).toFixed(1)}%`));
       fPerson.style.setProperty('--py', `${((1 - smooth(0.4, 1, p)) * 45).toFixed(1)}%`);
       fPerson.style.setProperty('--mx', `${(mSm.x * -26).toFixed(1)}px`);
     }
